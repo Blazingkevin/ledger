@@ -1,0 +1,1 @@
+A replicated, crash-safe double-entry ledger engine in Go
